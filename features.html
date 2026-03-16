@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>School Supplies Store</title>
+    <link rel="icon" href="img/logo.jpg" type="image/x-icon"> 
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet"/>
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: #f4f4f4;
+        }
+        .hero {
+            background-image: url('img/school2.jpg'); /* Background image for hero section */
+            background-size: cover;
+            background-position: center;
+            height: 50vh; /* Adjust height as needed */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .category {
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+            text-align: center;
+            height: 300px; /* Fixed height for uniformity */
+        }
+        .category-image {
+            width: 100%;
+            height: 150px; /* Fixed height for uniformity */
+            object-fit: cover; /* Ensures images cover the area without distortion */
+            border-radius: 8px;
+        }
+        .section-title {
+            margin-top: 40px;
+            margin-bottom: 20px;
+            font-size: 2rem;
+            font-weight: bold;
+            text-align: center;
+        }
+    </style>
+</head>
+<body class="bg-gray-100">
+
+    <!-- Navbar -->
+    <nav class="bg-blue-600 py-4 shadow-md">
+        <div class="container mx-auto flex justify-between items-center px-4">
+            <div class="flex items-center">
+                <img alt="School Supplies Store logo" class="h-10" height="40" src='img/logo.jpg'>
+                <span class="ml-2 text-xl font-bold text-white">School Supplies Store</span>
+            </div>
+            <div class="flex space-x-6">
+                <a class="text-white font-medium" href="home.html">Home</a>
+                <a class="text-white font-medium" href="Registered.html">Register</a>
+                <a class="text-white font-medium" href="Login.html">Log in</a>
+                <a class="text-white font-medium" href="features.html">Features</a>
+                <a class="text-white font-medium" href="plans.html">Plans</a>
+                <a class="text-white font-medium" href="help.html">Help</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <!-- Removed the text from here -->
+    </section>
+
+    <div class="container mx-auto">
+        <h1 class="text-4xl font-bold text-center mb-10">Featured School Supplies Categories</h1>
+
+        <!-- Writing Supplies Section -->
+        <h2 class="section-title">Writing Supplies</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div class="category">
+                <img src="img/writing1.jpg" alt="Writing Tools" class="category-image">
+                <h2 class="text-xl font-semibold mt-2">Writing Tools</h2>
+                <p>From pens and pencils to markers and highlighters, find all the writing tools you need for your studies.</p>
+            </div>
+            <div class="category">
+                <img src="img/writing2.jpg" alt="Notebooks" class="category-image">
+                <h2 class="text-xl font-semibold mt-2">Notebooks</h2>
+                <p>Discover our wide selection of notebooks, perfect for taking notes, journaling, and organizing your thoughts.</p>
+            </div>
+            <div class="category">
+                <img src="img/writing3.jpg" alt="Flashcards" class="category-image">
+                <h2 class="text-xl font-semibold mt-2">Flashcards</h2>
+                <p>Enhance your study sessions with our flashcards, perfect for memorizing key concepts and vocabulary.</p>
+            </div>
+            <div class="category">
+                <img src="img/writing4.jpg" alt="Markers" class="category-image">
+                <h2 class="text-xl font-semibold mt-2">Markers</h2>
+                <p>Brighten up your notes with our vibrant markers, perfect for highlighting and drawing.</p>
+            </div>
+        </div>
+
+        <!-- Art Supplies Section -->
+        <h2 class="section-title">Art Supplies</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div class="category">
+                <img src="img/art1.jpg" alt="Art Supplies" class="category-image">
+                <h2 class="text-xl font-semibold mt-2">Art Supplies</h2>
+                <p>Unleash your creativity with our range of art supplies, including paints, brushes, and sketchbooks.</p>
+            </div>
+            <div class="category">
+                <img src="img/art2.jpg" alt="Organization Supplies" class="category-image">
+                <h2 class="text-xl font-semibold mt-2">Organization Supplies</h2>
+                <p>Stay organized with our selection of binders, folders, and planners to keep your schoolwork in order.</p>
+            </div>
+            <div class="category">
+                <img src="img/art3.jpg" alt="Color Pencils" class="category-image">
+                <h2 class="text-xl font-semibold mt-2">Color Pencils</h2>
+                <p>Add color to your artwork with our high-quality color pencils, perfect for shading and blending.</p>
+            </div>
+            <div class="category">
+                <img src="img/art4.jpg" alt="Sketch Pads" class="category-image">
+                <h2 class="text-xl font-semibold mt-2">Sketch Pads</h2>
+                <p>Capture your ideas and sketches in our premium sketch pads, designed for artists of all levels.</p>
+            </div>
+        </div>
+
+        <!-- Technology Section -->
+        <h2 class="section-title">Technology</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div class="category">
+                <img src="img/technology1.jpg" alt="Technology" class="category-image">
+                <h2 class="text-xl font-semibold mt-2">Technology</h2>
+                <p>Explore our range of tech gadgets, including calculators, tablets, and accessories to enhance your learning.</p>
+            </div>
+            <div class="category">
+                <img src="img/technology2.jpg" alt="Science Kits" class="category-image">
+                <h2 class="text-xl font-semibold mt-2">Science Kits</h2>
+                <p>Explore the wonders of science with our hands-on science kits that make learning fun and interactive.</p>
+            </div>
+            <div class="category">
+                <img src="img/technology3.jpg" alt="Laptops" class="category-image">
+                <h2 class="text-xl font-semibold mt-2">Laptops</h2>
+                <p>Stay connected and productive with our selection of laptops, perfect for school and beyond.</p>
+            </div>
+            <div class="category">
+                <img src="img/technology4.jpg" alt="Headphones" class="category-image">
+                <h2 class="text-xl font-semibold mt-2">Headphones</h2>
+                <p>Immerse yourself in your studies with our comfortable and high-quality headphones.</p>
+            </div>
+        </div>
+
+        <!-- Additional Categories Section -->
+        <h2 class="section-title">Additional Categories</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div class="category">
+                <img src="img/geometry1.jpg" alt="Geometry Sets" class="category-image">
+                <h2 class="text-xl font-semibold mt-2">Geometry Sets</h2>
+                <p>Get precise measurements with our geometry sets, perfect for math classes and projects.</p>
+            </div>
+            <div class="category">
+                <img src="img/geometry2.jpg" alt="Whiteboards" class="category-image">
+                <h2 class="text-xl font-semibold mt-2">Whiteboards</h2>
+                <p>Ideal for brainstorming and presentations, our whiteboards are a must-have for any study space.</p>
+            </div>
+            <div class="category">
+                <img src="img/geometry3.jpg" alt="Clipboards" class="category-image">
+                <h2 class="text-xl font-semibold mt-2">Clipboards</h2>
+                <p>Keep your papers organized and accessible with our sturdy clipboards, perfect for on-the-go notes.</p>
+            </div>
+            <div class="category">
+                <img src="img/geometry4.jpg" alt="Stickers" class="category-image">
+                <h2 class="text-xl font-semibold mt-2">Stickers</h2>
+                <p>Add a personal touch to your belongings with our fun and colorful stickers.</p>
+            </div>
+        </div>
+
+    <!-- Footer -->
+    <footer class="bg-white py-4 shadow-md">
+        <div class="container mx-auto text-center">
+            <p class="text-gray-600">© 2025 School Supplies Store. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

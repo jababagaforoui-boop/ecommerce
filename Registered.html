@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Register Account</title>
+    <link rel="icon" href="img/logo.jpg" type="image/x-icon"> <!-- Fixed closing bracket -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"/>
+</head>
+<body class="bg-gray-100 flex flex-col min-h-screen">
+
+    <!-- Header -->
+    <header class="bg-blue-600 p-4 shadow-md">
+        <div class="container mx-auto flex justify-between items-center">
+            <h1 class="text-white text-2xl font-bold">School Supplies Store</h1>
+            <nav>
+                <ul class="flex space-x-4 text-white">
+                    <li><a href="home.html" class="hover:underline">Home</a></li>
+                    <li><a href="Registered.html" class="hover:underline">Register</a></li>
+                    <li><a href="Login.html" class="hover:underline">Login</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="bg-white shadow-lg rounded-lg flex max-w-4xl w-full mx-auto my-14">
+        <div class="bg-green-700 text-white p-8 rounded-l-lg w-1/2 flex flex-col justify-between">
+            <div>
+                <img alt="Company Logo" class="mb-8" height="50" src="img/logo.jpg" width="50"/> 
+                <h1 class="text-3xl font-bold mb-4">Welcome to....</h1>
+                <p class="mb-8">Thank you for visiting the School Supplies Store! We have everything you need for school, making it easy and affordable for everyone.</p>
+            </div>
+        </div>
+        <div class="p-8 w-1/2 flex flex-col justify-between">
+            <div class="flex justify-between items-center mb-8">
+                <h2 class="text-2xl font-bold text-green-700">Register Account</h2>
+            </div>
+            <div>
+                <p class="mb-4">Please fill in the details to create your account.</p>
+                <form onsubmit="registerUser (event)">
+                    <div class="mb-4">
+                        <input id="reg-username" type="text" placeholder="Username" class="w-full p-2 border border-gray-300 rounded" required/>
+                    </div>
+                    <div class="mb-4">
+                        <input id="reg-email" type="email" placeholder="Email" class="w-full p-2 border border-gray-300 rounded" required/>
+                    </div>
+                    <div class="mb-4">
+                        <input id="reg-password" type="password" placeholder="Password" class="w-full p-2 border border-gray-300 rounded" required/>
+                    </div>
+                    <div class="mb-4">
+                        <input id="reg-confirm-password" type="password" placeholder="Confirm Password" class="w-full p-2 border border-gray-300 rounded" required/>
+                    </div>
+                    <button type="submit" class="bg-green-700 text-white font-semibold py-2 px-4 rounded-full w-full">Register</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function registerUser (event) {
+            event.preventDefault(); // Prevent form submission
+
+            const username = document.getElementById('reg-username').value;
+            const password = document.getElementById('reg-password').value;
+            const confirmPassword = document.getElementById('reg-confirm-password').value;
+
+            // Check if passwords match
+            if (password !== confirmPassword) {
+                alert("Passwords do not match. Please try again.");
+                return;
+            }
+
+            // Store the username and password in localStorage
+            localStorage.setItem('username', username);
+            localStorage.setItem('password', password);
+
+            // Redirect to login page
+            window.location.href = "login.html";
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>School Supplies Vocabulary Flashcards</title>
+    <link rel="icon" href="img/logo.jpg" type="image/x-icon"> <!-- Favicon -->
+    <!-- Bootstrap CSS -->
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet"/>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet"/>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <style>
+        .bg-school {
+            background-color: #fdf7fd; 
+        }
+        .card {
+            padding: 1rem; 
+            border-radius: 0.5rem; 
+            height: 400px; /* Fixed height for uniformity */
+        }
+        .product-image {
+            height: 150px; /* Fixed height for images */
+            object-fit: cover; /* Ensures the image covers the area without distortion */
+        }
+        .btn-landscape {
+            width: 100%; /* Make the button full width */
+            background-color: black; /* Button background color */
+            color: white; /* Button text color */
+        }
+        header {
+            background-color: gray; /* Header background color */
+        }
+        .rating {
+            color: gold;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 font-sans">
+
+    <!-- Header -->
+    <header class="bg-blue-600 p-4 shadow-md">
+        <div class="container mx-auto flex justify-between items-center">
+            <h1 class="text-white text-2xl font-bold">School Supplies Store</h1>
+            <nav>
+                <ul class="flex space-x-4 text-white">
+                    <li><a href="index.html" class="hover:underline">Home</a></li>
+                    <li><a href="Shop.html" class="hover:underline">Shop</a></li>
+                    <li><a href="About us.html" class="hover:underline">About Us</a></li>
+                    <li><a href="Contact.html" class="hover:underline">Contact</a></li>
+                    <li><a href="cart.html" class="hover:underline">Cart</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="row">
+            <div class="col-12 text-center mb-4">
+                <div class="bg-school p-3 rounded">
+                    <h2>School Supplies</h2>
+                    <p>Vocabulary Flashcards</p>
+                </div>
+            </div>
+
+            <!-- Writing Tools Section -->
+            <div class="col-12">
+                <h2 class="font-weight-bold mt-4 mb-2">Writing Tools</h2>
+            </div>
+            <div class="col-md-3 mb-4">
+                <div class="bg-school card text-center">
+                    <img alt="Pencil image" class="product-image mx-auto mb-2" src="img/pencil.jpg" />
+                    <p class="font-weight-bold">Pencil</p>
+                    <p>Price: ₱10</p>
+                    <p>Quantity: <span id="pencil-quantity">1</span></p>
+                    <div class="d-flex justify-content-center mb-2">
+                        <button class="btn btn-outline-secondary btn-sm" onclick="changeQuantity('pencil', -1)">-</button>
+                        <button class="btn btn-outline-secondary btn-sm" onclick="changeQuantity('pencil', 1)">+</button>
+                    </div>
+                    <div class="rating mb-2">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <button class="btn btn-landscape" onclick="addToCart('Pencil', 10, 'pencil-quantity')">
+                        <i class="fas fa-shopping-cart"></i> Add to Cart
+                    </button>
+                </div>
+            </div>
+            <div class="col-md-3 mb-4">
+                <div class="bg-school card text-center">
+                    <img alt="Ballpen image" class="product-image mx-auto mb-2" src="img/ballpen.jpg" />
+                    <p class="font-weight-bold">Ballpen</p>
+                    <p>Price: ₱15</p>
+                    <p>Quantity: <span id="ballpen-quantity">1</span></p>
+                    <div class="d-flex justify-content-center mb-2">
+                        <button class="btn btn-outline-secondary btn-sm" onclick="changeQuantity('ballpen', -1)">-</button>
+                        <button class="btn btn-outline-secondary btn-sm" onclick="changeQuantity('ballpen', 1)">+</button>
+                    </div>
+                    <div class="rating mb-2">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <button class="btn btn-landscape" onclick="addToCart('Ballpen', 15, 'ballpen-quantity')">
+                        <i class="fas fa-shopping-cart"></i> Add to Cart
+                    </button>
+                </div>
+            </div>
+            <div class="col-md-3 mb-4">
+                <div class="bg-school card text-center">
+                    <img alt="Color Pencil image" class="product-image mx-auto mb-2" src="img/colorpencil.jpg" />
+                    <p class="font-weight-bold">Color Pencil</p>
+                    <p>Price: ₱30</p>
+                    <p>Quantity: <span id="colorpencil-quantity">1</span></p>
+                    <div class="d-flex justify-content-center mb-2">
+                        <button class="btn btn-outline-secondary btn-sm" onclick="changeQuantity('colorpencil', -1)">-</button>
+                        <button class="btn btn-outline-secondary btn-sm" onclick="changeQuantity('colorpencil', 1)">+</button>
+                    </div>
+                    <div class="rating mb-2">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                        <i class="far fa-star"></i>
+                    </div>
+                    <button class="btn btn-landscape" onclick="addToCart('Color Pencil', 30, 'colorpencil-quantity')">
+                        <i class="fas fa-shopping-cart"></i> Add to Cart
+                    </button>
+                </div>
+            </div>
+            <div class="col-md-3 mb-4">
+                <div class="bg-school card text-center">
+                    <img alt="Marker image" class="product-image mx-auto mb-2" src="img/marker.jpg" />
+                    <p class="font-weight-bold">Marker</p>
+                    <p>Price: ₱15</p>
+                    <p>Quantity: <span id="marker-quantity">1</span></p>
+                    <div class="d-flex justify-content-center mb-2">
+                        <button class="btn btn-outline-secondary btn-sm" onclick="changeQuantity('marker', -1)">-</button>
+                        <button class="btn btn-outline-secondary btn-sm" onclick="changeQuantity('marker', 1)">+</button>
+                    </div>
+                    <div class="rating mb-2">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i>
+                    </div>
+                    <button class="btn btn-landscape" onclick="addToCart('Marker', 15, 'marker-quantity')">
+                        <i class="fas fa-shopping-cart"></i> Add to Cart
+                    </button>
+                </div>
+            </div>
+
+            <!-- Paper Products Section -->
+            <div class="col-12">
+                <h2 class="font-weight-bold mt-4 mb-2">Paper Products</h2>
+            </div>
+            <div class="col-md-3 mb-4">
+                <div class="bg-school card text-center">
+                    <img alt="Paper image" class="product-image mx-auto mb-2" src="img/paper.jpg" />
+                    <p class="font-weight-bold">Paper</p>
+                    <p>Price: ₱50</p>
+                    <p>Quantity: <span id="paper-quantity">1</span></p>
+                    <div class="d-flex justify-content-center mb-2">
+                        <button class="btn btn-outline-secondary btn-sm" onclick="changeQuantity('paper', -1)">-</button>
+                        <button class="btn btn-outline-secondary btn-sm" onclick="changeQuantity('paper', 1)">+</button>
+                    </div>
+                    <div class="rating mb-2">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i>
+                    </div>
+                    <button class="btn btn-landscape" onclick="addToCart('Paper', 50, 'paper-quantity')">
+                        <i class="fas fa-shopping-cart"></i> Add to Cart
+                    </button>
+                </div>
+            </div>
+            <div class="col-md-3 mb-4">
+                <div class="bg-school card text-center">
+                    <img alt="Bond Paper image" class="product-image mx-auto mb-2" src="img/bondpaper.jpg" />
+                    <p class="font-weight-bold">Bond Paper</p>
+                    <p>Price: ₱20</p>
+                    <p>Quantity: <span id="bond-paper-quantity">1</span></p>
+                    <div class="d-flex justify-content-center mb-2">
+                        <button class="btn btn-outline-secondary btn-sm" onclick="changeQuantity('bond-paper', -1)">-</button>
+                        <button class="btn btn-outline-secondary btn-sm" onclick="changeQuantity('bond-paper', 1)">+</button>
+                    </div>
+                    <div class="rating mb-2">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i>
+                        <i class="far fa-star"></i>
+                    </div>
+                    <button class="btn btn-landscape" onclick="addToCart('Bond Paper',20, 'bond-paper-quantity')">
+                        <i class="fas fa-shopping-cart"></i> Add to Cart
+                    </button>
+                </div>
+            </div>
+            <div class="col-md-3 mb-4">
+                <div class="bg-school card text-center">
+                    <img alt="Notebook image" class="product-image mx-auto mb-2" src="img/notebook.jpg" />
+                    <p class="font-weight-bold">Notebook</p>
+                    <p>Price: ₱60</p>
+                    <p>Quantity: <span id="notebook-quantity">1</span></p>
+                    <div class="d-flex justify-content-center mb-2">
+                        <button class="btn btn-outline-secondary btn-sm" onclick="changeQuantity('notebook', -1)">-</button>
+                        <button class="btn btn-outline-secondary btn-sm" onclick="changeQuantity('notebook', 1)">+</button>
+                    </div>
+                    <div class="rating mb-2">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <button class="btn btn-landscape" onclick="addToCart('Notebook', 60, 'notebook-quantity')">
+                        <i class="fas fa-shopping-cart"></i> Add to Cart
+                    </button>
+                </div>
+            </div>
+            <div class="col-md-3 mb-4">
+                <div class="bg-school card text-center">
+                    <img alt="Books image" class="product-image mx-auto mb-2" src="img/book.jpg" />
+                    <p class="font-weight-bold">Books</p>
+                    <p>Price: ₱200</p>
+                    <p>Quantity: <span id="book-quantity">1</span></p>
+                    <div class="d-flex justify-content-center mb-2">
+                        <button class="btn btn-outline-secondary btn-sm" onclick="changeQuantity('book', -1)">-</button>
+                        <button class="btn btn-outline-secondary btn-sm" onclick="changeQuantity('book', 1)">+</button>
+                    </div>
+                    <div class="rating mb-2">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <button class="btn btn-landscape" onclick="addToCart('Books', 200, 'book-quantity')">
+                        <i class="fas fa-shopping-cart"></i> Add to Cart
+                    </button>
+                </div>
+            </div>
+
+            <!-- Accessories Section -->
+            <div class="col-12">
+                <h2 class="font-weight-bold mt-4 mb-2">Accessories</h2>
+            </div>
+            <div class="col-md-3 mb-4">
+                <div class="bg-school card text-center">
+                    <img alt="Stapler image" class="product-image mx-auto mb-2" src="img/stapler.jpg" />                   
+                    <p class="font-weight-bold">Stapler</p>
+                    <p>Price: ₱30</p>
+                    <p>Quantity: <span id="stapler-quantity">1</span></p>
+                    <div class="d-flex justify-content-center mb-2">
+                        <button class="btn btn-outline-secondary btn-sm" onclick="changeQuantity('stapler', -1)">-</button>
+                        <button class="btn btn-outline-secondary btn-sm" onclick="changeQuantity('stapler', 1)">+</button>
+                    </div>
+                    <div class="rating mb-2">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i>
+                        <i class="far fa-star"></i>
+                    </div>
+                    <button class="btn btn-landscape" onclick="addToCart('Stapler', 30, 'stapler-quantity')">
+                        <i class="fas fa-shopping-cart"></i> Add to Cart
+                    </button>
+                </div>
+            </div>
+            <div class="col-md-3 mb-4">
+                <div class="bg-school card text-center">
+                    <img alt="Paper clips image" class="product-image mx-auto mb-2" src="img/paperclips.jpg" />
+                    <p class="font-weight-bold">Paper Clips</p>
+                    <p>Price: ₱8</p>
+                    <p>Quantity: <span id="paper-clips-quantity">1</span></p>
+                    <div class="d-flex justify-content-center mb-2">
+                        <button class="btn btn-outline-secondary btn-sm" onclick="changeQuantity('paper-clips', -1)">-</button>
+                        <button class="btn btn-outline-secondary btn-sm" onclick="changeQuantity('paper-clips', 1)">+</button>
+                    </div>
+                    <div class="rating mb-2">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i>
+                        <i class="far fa-star"></i>
+                    </div>
+                    <button class="btn btn-landscape" onclick="addToCart('Paper Clips', 8, 'paper-clips-quantity')">
+                        <i class="fas fa-shopping-cart"></i> Add to Cart
+                    </button>
+                </div>
+            </div>
+            <div class="col-md-3 mb-4">
+                <div class="bg-school card text-center">
+                    <img alt="Lunch box image" class="product-image mx-auto mb-2" src="img/lunchbox.jpg" />
+                    <p class="font-weight-bold">Lunch Box</p>
+                    <p>Price: ₱150</p>
+                    <p>Quantity: <span id="lunch-box-quantity">1</span></p>
+                    <div class="d-flex justify-content-center mb-2">
+                        <button class="btn btn-outline-secondary btn-sm" onclick="changeQuantity('lunch-box', -1)">-</button>
+                        <button class="btn btn-outline-secondary btn-sm" onclick="changeQuantity('lunch-box', 1)">+</button>
+                    </div>
+                    <div class="rating mb-2">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i>
+                    </div>
+                    <button class="btn btn-landscape" onclick="addToCart('Lunch Box', 150, 'lunch-box-quantity')">
+                        <i class="fas fa-shopping-cart"></i> Add to Cart
+                    </button>
+                </div>
+            </div>
+            <div class="col-md-3 mb-4">
+                <div class="bg-school card text-center">
+                    <img alt="Book bag image" class="product-image mx-auto mb-2" src="img/bookbag.jpg" />
+                    <p class="font-weight-bold">Book Bag</p>
+                    <p>Price: ₱300</p>
+                    <p>Quantity: <span id="book-bag-quantity">1</span></p>
+                    <div class="d-flex justify-content-center mb-2">
+                        <button class="btn btn-outline-secondary btn-sm" onclick="changeQuantity('book-bag', -1)">-</button>
+                        <button class="btn btn-outline-secondary btn-sm" onclick="changeQuantity('book-bag', 1)">+</button>
+                    </div>
+                    <div class="rating mb-2">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <button class="btn btn-landscape" onclick="addToCart('Book Bag', 300, 'book-bag-quantity')">
+                        <i class="fas fa-shopping-cart"></i> Add to Cart
+                    </button>
+                </div>
+            </div>
+
+            <!-- Electronics Section -->
+            <div class="col-12">
+                <h2 class="font-weight-bold mt-4 mb-2">Electronics</h2>
+            </div>
+            <div class="col-md-3 mb-4">
+                <div class="bg-school card text-center">
+                    <img alt="Tablet image" class="product-image mx-auto mb-2" src="img/tablet.jpg" />
+                    <p class="font-weight-bold">Tablet</p>
+                    <p>Price: ₱15,000</p>
+                    <p>Quantity: <span id="tablet-quantity">1</span></p>
+                    <div class="d-flex justify-content-center mb-2">
+                        <button class="btn btn-outline-secondary btn-sm" onclick="changeQuantity('tablet', -1)">-</button>
+                        <button class="btn btn-outline-secondary btn-sm" onclick="changeQuantity('tablet', 1)">+</button>
+                    </div>
+                    <div class="rating mb-2">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <button class="btn btn-landscape" onclick="addToCart('Tablet', 15000, 'tablet-quantity')">
+                        <i class="fas fa-shopping-cart"></i> Add to Cart
+                    </button>
+                </div>
+            </div>
+            <div class="col-md-3 mb-4">
+                <div class="bg-school card text-center">
+                    <img alt="Printer image" class="product-image mx-auto mb-2" src="img/printer.jpg" />
+                    <p class="font-weight-bold">Printer</p>
+                    <p>Price: ₱5,000</p>
+                    <p>Quantity: <span id="printer-quantity">1</span></p>
+                    <div class="d-flex justify-content-center mb-2">
+                        <button class="btn btn-outline-secondary btn-sm" onclick="changeQuantity('printer', -1)">-</button>
+                        <button class="btn btn-outline-secondary btn-sm" onclick="changeQuantity('printer', 1)">+</button>
+                    </div>
+                    <div class="rating mb-2">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i>
+                    </div>
+                    <button class="btn btn-landscape" onclick="addToCart('Printer', 5000, 'printer-quantity')">
+                        <i class="fas fa-shopping-cart"></i> Add to Cart
+                    </button>
+                </div>
+            </div>
+            <div class="col-md-3 mb-4">
+                <div class="bg-school card text-center">
+                    <img alt="Laptop image" class="product-image mx-auto mb-2" src="img/laptop.jpg" />
+                    <p class="font-weight-bold">Laptop</p>
+                    <p>Price: ₱30,000</p>
+                    <p>Quantity: <span id="laptop-quantity">1</span></p>
+                    <div class="d-flex justify-content-center mb-2">
+                        <button class="btn btn-outline-secondary btn-sm" onclick="changeQuantity('laptop', -1)">-</button>
+                        <button class="btn btn-outline-secondary btn-sm" onclick="changeQuantity('laptop', 1)">+</button>
+                    </div>
+                    <div class="rating mb-2">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <button class="btn btn-landscape" onclick="addToCart('Laptop', 30000, 'laptop-quantity')">
+                        <i class="fas fa-shopping-cart"></i> Add to Cart
+                    </button>
+                </div>
+            </div>
+            <div class="col-md-3 mb-4">
+                <div class="bg-school card text-center">
+                    <img alt="Smartphone image" class="product-image mx-auto mb-2" src="img/smartphone.jpg" />
+                    <p class="font-weight-bold">Smartphone</p>
+                    <p>Price: ₱20,000</p>
+                    <p>Quantity: <span id="smartphone-quantity">1</span></p>
+                    <div class="d-flex justify-content-center mb-2">
+                        <button class="btn btn-outline-secondary btn-sm" onclick="changeQuantity('smartphone', -1)">-</button>
+                        <button class="btn btn-outline-secondary btn-sm" onclick="changeQuantity('smartphone', 1)">+</button>
+                    </div>
+                    <div class="rating mb-2">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <button class="btn btn-landscape" onclick="addToCart('Smartphone', 20000, 'smartphone-quantity')">
+                        <i class="fas fa-shopping-cart"></i> Add to Cart
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS (optional) -->
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+
+    <script>
+        function changeQuantity(product, change) {
+            const quantityElement = document.getElementById(`${product}-quantity`);
+            let currentQuantity = parseInt(quantityElement.innerText);
+            currentQuantity += change;
+            if (currentQuantity < 1) currentQuantity = 1; // Prevent negative quantity
+            quantityElement.innerText = currentQuantity;
+        }
+
+        function addToCart(productName, price, quantityId) {
+            const quantityElement = document.getElementById(quantityId);
+            const quantity = parseInt(quantityElement.innerText);
+            if (quantity > 0) {
+                // Get existing cart from localStorage or create a new one
+                let cart = JSON.parse(localStorage.getItem('cart')) || [];
+                
+                // Check if the product is already in the cart
+                const existingProductIndex = cart.findIndex(item => item.name === productName);
+                if (existingProductIndex > -1) {
+                    // Update quantity if product already exists
+                    cart[existingProductIndex].quantity += quantity;
+                } else {
+                    // Add new product to cart
+                    cart.push({ 
+                        name: productName, 
+                        price: price, 
+                        quantity: quantity, 
+                        image: `img/${productName.toLowerCase().replace(' ', '-')}.jpg` // Ensure this path is correct
+                    });
+                }
+
+                // Save updated cart to localStorage
+                localStorage.setItem('cart', JSON.stringify(cart));
+
+                // Redirect to cart page
+                window.location.href = 'cart.html'; // Ensure this path is correct
+            } else {
+                alert(`Please select at least one ${productName}.`);
+            }
+        }
+    </script>
+
+    <!-- Footer -->
+    <footer class="bg-blue-600 p-4 text-center text-white">
+        <p>&copy; 2025 School Supplies Store. All rights reserved.</p>
+    </footer>
+</body>
+</html>

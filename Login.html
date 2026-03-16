@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Log In</title>
+    <link rel="icon" href="img/logo.jpg" type="image/x-icon"> <!-- Favicon -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet"/>
+    <script>
+        function validateLogin(event) {
+            event.preventDefault(); // Prevent form submission
+
+            // Get the input values
+            const username = document.getElementById('username').value;
+            const password = document.getElementById('password').value;
+
+            // Retrieve stored credentials from localStorage
+            const storedUsername = localStorage.getItem('username');
+            const storedPassword = localStorage.getItem('password');
+
+            // Validate credentials
+            if (username === storedUsername && password === storedPassword) {
+                // Redirect to home page if credentials are correct
+                window.location.href = "index.html";
+            } else {
+                // Show an alert if credentials are incorrect
+                alert("Incorrect username or password. Please try again.");
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-100 flex flex-col min-h-screen">
+
+    <!-- Header -->
+    <header class="bg-blue-600 p-4 shadow-md">
+        <div class="container mx-auto flex justify-between items-center">
+            <h1 class="text-white text-2xl font-bold">School Supplies Store</h1>
+            <nav>
+                <ul class="flex space-x-4 text-white">
+                    <li><a href="home.html" class="hover:underline">Home</a></li>
+                    <li><a href="Registered.html" class="hover:underline">Register</a></li>
+                    <li><a href="Login.html" class="hover:underline">Login</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="bg-white shadow-lg rounded-lg flex max-w-4xl w-full mx-auto my-14">
+        <div class="bg-green-700 text-white p-8 rounded-l-lg w-1/2 flex flex-col justify-between">
+            <div>
+                <img alt="Company Logo" class="mb-8" height="50" src="img/logo.jpg" width="50"/> 
+                <h1 class="text-3xl font-bold mb-4">Welcome to....</h1>
+                <p class="mb-8">
+                    Hello and welcome to the School Supplies Store! Find all your school supplies in one place, with great deals for students and parents.
+                </p>
+            </div>
+        </div>
+        <div class="p-8 w-1/2 flex flex-col justify-between">
+            <div class="flex justify-between items-center mb-8">
+                <h2 class="text-2xl font-bold text-green-700">Log in to your Account</h2>
+            </div>
+            <div>
+                <p class="mb-4"> Please login to your account.</p>
+                <form onsubmit="validateLogin(event)">
+                    <div class="mb-4">
+                        <input id="username" class="w-full p-2 border border-gray-300 rounded" placeholder="Username" type="text" required/>
+                    </div>
+                    <div class="mb-4">
+                        <input id="password" class="w-full p-2 border border-gray-300 rounded" placeholder="Password" type="password" required/>
+                    </div>
+                    <div class="flex justify-between items-center mb-4">
+                        <label class="flex items-center">
+                            <input class="mr-2" type="checkbox"/>
+                            Remember me
+                        </label>
+                        <a class="text-green-700" href="#">Forgot Password?</a>
+                    </div>
+                    <button type="submit" class="bg-green-700 text-white font-semibold py-2 px-4 rounded-full w-full">Login</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

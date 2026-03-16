@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>School Supplies Store</title>
+    <link rel="icon" href="img/logo.jpg" type="image/x-icon"> 
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet"/>
+    <style>
+        .hero {
+            background-image: url('img/home.jpg'); /* Set the background image */
+            background-size: cover; /* Cover the entire section */
+            background-position: center; /* Center the image */
+            height: 100vh; /* Fullscreen height */
+            display: flex; /* Use flexbox for centering */
+            align-items: center; /* Center vertically */
+            justify-content: center; /* Center horizontally */
+        }
+        .dropdown-content {
+            display: none; /* Hide dropdown content by default */
+            position: absolute; /* Position it below the button */
+            background-color: white; /* Background color */
+            min-width: 200px; /* Minimum width */
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2); /* Shadow for dropdown */
+            z-index: 1; /* Ensure it appears above other content */
+        }
+        .dropdown:hover .dropdown-content {
+            display: block; /* Show dropdown on hover */
+        }
+    </style>
+</head>
+<body class="font-roboto">
+    <!-- Navbar -->
+    <nav class="bg-white py-4 shadow-md">
+        <div class="container mx-auto flex justify-between items-center px-4">
+            <div class="flex items-center">
+                <img alt="School Supplies Store logo" class="h-10" height="40" src='img/logo.jpg'>
+                <span class="ml-2 text-xl font-bold">School Supplies Store</span>
+            </div>
+            <div class="flex space-x-6 relative">
+                <div class="dropdown relative group">
+                    <button class="text-gray-700 font-medium">PLANS <i class="fas fa-caret-down"></i></button>
+                    <div class="dropdown-content p-4">
+                        <a href="plans.html" class="block text-gray-700 hover:bg-gray-200 p-2 rounded">View Plans</a>
+                    </div>
+                </div>
+                <div class="dropdown relative group">
+                    <button class="text-gray-700 font-medium">FEATURES <i class="fas fa-caret-down"></i></button>
+                    <div class="dropdown-content p-4">
+                        <a href="features.html" class="block text-gray-700 hover:bg-gray-200 p-2 rounded">Explore Features</a>
+                    </div>
+                </div>
+                <div class="dropdown relative group">
+                    <button class="text-gray-700 font-medium">HELP & LEARNING <i class="fas fa-caret-down"></i></button>
+                    <div class="dropdown-content p-4">
+                        <a href="help.html" class="block text-gray-700 hover:bg-gray-200 p-2 rounded">Get Help</a>
+                    </div>
+                </div>
+                <div class="dropdown relative group">
+                    <button class="text-gray-700 font-medium">ABOUT US <i class="fas fa-caret-down"></i></button>
+                    <div class="dropdown-content p-4">
+                        <a href="about.html" class="block text-gray-700 hover:bg-gray-200 p-2 rounded">Learn More</a>
+                    </div>
+                </div>
+            </div>
+            <div class="flex space-x-4">
+                <a class="text-green-600 font-medium" href="Registered.html">Sign up</a>
+                <span class="text-gray-500">or</span>
+                <a class="text-green-600 font-medium" href="Login.html">Log in</a>
+            </div>
+        </div>
+    </nav>
+    <!-- Hero Section -->
+    <section class="hero text-white">
+        <div class="container mx-auto text-center px-4">
+            <h1 class="text-4xl font-bold mb-4">Feel organized without the effort</h1>
+            <p class="text-lg mb-8">Evernote helps you capture and prioritize ideas, projects, and to-do lists, so nothing falls through the cracks.</p>
+            <a class="bg-white text-green-600 font-bold py-3 px-6 rounded-full" href="Registered.html">SIGN UP FOR FREE</a>
+        </div>
+    </section>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Logout</title>
+    <link rel="icon" href="img/logo.jpg" type="image/x-icon"> <!-- Favicon -->
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet"/>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #f8f9fa;
+        }
+        .logout-container {
+            text-align: center;
+            padding: 20px;
+            border: 1px solid #dee2e6;
+            border-radius: 8px;
+            background-color: white;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+    <script>
+        function confirmLogout() {
+            const confirmation = confirm("Do you really want to log out of your account?");
+            if (confirmation) {
+                // Clear user data from localStorage
+                localStorage.removeItem('username');
+                localStorage.removeItem('password');
+                // Redirect to home.html
+                alert("You have officially logged out of your account. Thank you for your time with us!");
+                window.location.href = "home.html";
+            } else {
+                // If the user cancels, stay on index.html
+                alert("You have chosen to stay logged in.");
+                window.location.href = "index.html"; // Redirect to index.html
+            }
+        }
+    </script>
+</head>
+<body onload="confirmLogout()">
+    <div class="logout-container">
+        <h2>Logging Out...</h2>
+        <p>Please wait while we log you out of your account.</p>
+        <p>Thank you for choosing our store! We appreciate your time and hope to see you again soon.</p>
+        <p>If you wish to cancel this action, please click the button below.</p>
+        <button class="btn btn-secondary" onclick="window.location.href='index.html'">Cancel</button>
+    </div>
+</body>
+</html>
